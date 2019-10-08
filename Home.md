@@ -7,6 +7,11 @@ In addition to providing the ORF predictions, borf also provides details about O
 
 ## Installation
 
+To install from PyPi:
+
+`pip install borf`
+
+
 ## Usage
 
 To run, call borf and provide it with a fasta file as the first argument.
